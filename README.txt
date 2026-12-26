@@ -1,19 +1,10 @@
-NEXTFRAME STUDIO — PORTFOLIO WEBSITE
+NEXTFRAME STUDIO WEBSITE
 
-HOW TO OPEN
-1. Extract nextframe_studio_website.zip.
+1. Extract the ZIP file.
 2. Open the nextframe_studio folder.
-3. Double-click index.html. It opens in Chrome or Edge.
-4. The site works locally; no installation or coding is required.
+3. Double-click index.html to preview the website in your browser.
+4. The contact section is configured to use adityathripathigzb@gmail.com.
 
-FILES
-- index.html
-- assets/noir-bean.png
-- assets/velvora.png
-- assets/ultra-step.png
+To publish the website, upload index.html to a hosting service with the help of a parent/guardian. Before publishing, consider using a separate business email approved by your parent/guardian rather than displaying a personal email publicly.
 
-BEFORE PUBLISHING
-- Replace the demo email address hello@nextframestudio.example with a parent/guardian-supervised contact address.
-- The three campaigns are fictional concept projects, not real client endorsements.
-- Only publish work and media you have permission to use.
-- Since the creator is under 18, involve a parent/guardian in public contact, client arrangements and payments.
+The three campaign tiles are fictional portfolio concepts, not real client endorsements.
